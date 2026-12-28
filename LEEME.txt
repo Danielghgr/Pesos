@@ -1,0 +1,24 @@
+PESOS: cómo publicarla gratis y ponerla en el iPhone
+
+PUBLICARLA (una sola vez, mejor desde un ordenador)
+1. Descomprime el zip.
+2. Crea una cuenta gratuita en github.com. El nombre de usuario saldrá en el enlace.
+3. Crea un repositorio nuevo (New repository), llámalo "pesos" y déjalo en Public.
+4. En el repositorio vacío, pulsa "uploading an existing file". Arrastra todos los
+   archivos de la carpeta (los archivos, no la carpeta) y pulsa "Commit changes".
+5. Ve a Settings > Pages. En "Branch" elige "main" y "/ (root)", y pulsa Save.
+6. Espera un par de minutos. Tu enlace será: https://TU-USUARIO.github.io/pesos/
+
+INSTALARLA EN CADA IPHONE
+1. Abre el enlace en Safari.
+2. Pulsa Compartir > Añadir a pantalla de inicio.
+3. Ábrela siempre desde el icono. Lo que apuntes en Safari no pasa a la app instalada.
+
+TUS DATOS
+Se guardan solo en tu móvil. No se suben a GitHub ni los ve nadie más.
+Si borras la app de la pantalla de inicio, se borran con ella: guarda antes una copia
+desde Ajustes > Guardar copia.
+
+ACTUALIZARLA
+Sube el archivo nuevo al repositorio con el mismo nombre. El cambio aparece la segunda
+vez que abras la app. Tus datos no se tocan.
